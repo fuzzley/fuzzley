@@ -1327,6 +1327,23 @@ A went live, from the main checkout's scripts at A's tip, with
   records and both commit maps, which a rollback after new commits needs,
   are kept in `~/Projects/personal/fuzzley-rewrite-records-2026-11-22/`.
 
+**The retakes (§4, §11 item 5), 2026-11-22,** at the user's request, pushed
+on 2026-12-01.
+
+- **Minesweeper's cover** was taken again from fuzzley.games, in a 1200 ×
+  900 window at a device pixel ratio of 4/3, so the page lays out as the
+  old 1200 px capture did and comes out 1600 × 1200. The game's look has
+  moved on, so the capture picks the Midnight blue theme (the
+  `fuzzley-theme` key in local storage) to keep the cover's cyan on navy.
+  `yarn screenshot` wrote it at 18.3 KiB, from 10.8, and said the tint
+  still matches. The space check now finds no enlarged copy of it on any
+  screen.
+- **Pong's cover was left as it is.** Pong is Phaser 2.0.5, which has no
+  renderer resolution: its canvas is 1024 × 768 on any screen, and CSS
+  stretches it. A capture at 1600 px would only enlarge the same pixels, so
+  the 1024 px cover already holds all the detail the game draws. A sharper
+  one needs fPong to draw at a higher resolution first.
+
 Finished on 2026-11-29: the figures read, and this folder moved to
 `docs/archive/repo-size/` (§11). Left to the user: removing `fuzzley-old`,
 and cloning again any clone on the Windows side. The backups are kept until
