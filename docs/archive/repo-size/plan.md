@@ -1293,11 +1293,23 @@ A went live, from the main checkout's scripts at A's tip, with
 - **B9.** Update games was enabled again, and its run by hand passed. Both
   games were up to date, so it pushed nothing.
 - **B10.** GitHub's figure for fuzzley was 168,573 KB on the day, as before.
+  No reading was taken on 2026-11-23: that day's reminder reached the
+  session only on 2026-11-29. On 2026-11-29 it was 2,231 KB. D1 and §10
+  expected it to stay high, held by the 3 pull requests' refs. They still
+  point at the old commits (056ec44, 2ad9f82, b204565), and GitHub still
+  serves c11b0db by its hash, but the figure fell anyway.
 - **B11.** `~/Projects/personal/fuzzley` was moved to `fuzzley-old` and
   cloned again: `size-pack` 2.21 MiB, at e2ee899. The old copy held nothing
-  that wasn't pushed, and its local config only the remote. It is kept until
-  the user says otherwise. Any clone on the Windows side is the user's to
-  clone again.
+  that wasn't pushed, and its local config only the remote. Any clone on the
+  Windows side is the user's to clone again. The user, 2026-11-22: "Delete
+  fuzzley-old when you confirm GitHub repo is as expected later in the
+  week". On 2026-11-29 every check passed: GitHub had only `main` (0f3b0a0)
+  and the 3 pull refs; a fresh clone descends from f9ebd34 (243 commits, 245
+  on `main`), passes `fsck --full` and is 2.22 MiB; and fuzzley.info served
+  0f3b0a0. `fuzzley-old` still held only `main` at c11b0db, which the backup
+  has, and generated files. Claude Code's safety check for a workspace
+  folder stopped its removal, with no one there to approve it, so removing
+  it (469 MiB) is left to the user.
 - **C1.** The Pages repository's backup was fetched to `main`, d1f81f2, cut
   off from GitHub, and passed `fsck --full`. Its bundle is
   `fuzzley.github.io-pre-rewrite.bundle` (138 MiB).
@@ -1307,12 +1319,15 @@ A went live, from the main checkout's scripts at A's tip, with
 - **C4.** The Pages deploy, run by hand, passed, and fuzzley.github.io
   served e2ee899. The freeze ended there.
 - **C5.** GitHub's figure for fuzzley.github.io was 140,846 KB on the day,
-  as before. A fresh clone is 23.69 KiB. GitHub's figures for both are still
-  to be read on 2026-11-23 and 2026-11-29.
+  as before, and 18 KB on 2026-11-29 (no reading on 2026-11-23, as B10
+  says): GitHub has collected its old objects. A fresh clone is 23.69 KiB on
+  both days.
 - **B12.** The two backup repositories and their bundles are kept until at
   least 2027-02-22. The dry runs' folder and `$WORK` were deleted. The day's
   records and both commit maps, which a rollback after new commits needs,
   are kept in `~/Projects/personal/fuzzley-rewrite-records-2026-11-22/`.
 
-Left: GitHub's figures on 2026-11-23 and 2026-11-29, then moving this folder
-to `docs/archive/repo-size/` (§11).
+Finished on 2026-11-29: the figures read, and this folder moved to
+`docs/archive/repo-size/` (§11). Left to the user: removing `fuzzley-old`,
+and cloning again any clone on the Windows side. The backups are kept until
+at least 2027-02-22 (B12).
