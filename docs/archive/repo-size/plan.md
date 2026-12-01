@@ -1308,8 +1308,9 @@ A went live, from the main checkout's scripts at A's tip, with
   on `main`), passes `fsck --full` and is 2.22 MiB; and fuzzley.info served
   0f3b0a0. `fuzzley-old` still held only `main` at c11b0db, which the backup
   has, and generated files. Claude Code's safety check for a workspace
-  folder stopped its removal, with no one there to approve it, so removing
-  it (469 MiB) is left to the user.
+  folder stopped its removal, with no one there to approve it. The user
+  asked again on 2026-12-01, and it was removed (469 MiB) that day, after
+  the same check of its refs and files.
 - **C1.** The Pages repository's backup was fetched to `main`, d1f81f2, cut
   off from GitHub, and passed `fsck --full`. Its bundle is
   `fuzzley.github.io-pre-rewrite.bundle` (138 MiB).
@@ -1345,6 +1346,5 @@ on 2026-12-01.
   one needs fPong to draw at a higher resolution first.
 
 Finished on 2026-11-29: the figures read, and this folder moved to
-`docs/archive/repo-size/` (§11). Left to the user: removing `fuzzley-old`,
-and cloning again any clone on the Windows side. The backups are kept until
-at least 2027-02-22 (B12).
+`docs/archive/repo-size/` (§11). Left to the user: cloning again any clone
+on the Windows side. The backups are kept until at least 2027-02-22 (B12).
